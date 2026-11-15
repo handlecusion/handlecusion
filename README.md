@@ -49,10 +49,10 @@ Building local-first substrates where agents can see, act, and leave evidence �
 
 | Project | Description | Stars | Merged PRs | Notes |
 |:--|:--|--:|:-:|:--|
-| [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | compress tool outputs, logs, files, and RAG chunks before they reach the LLM | ⭐ 79,500 | [2](https://github.com/headroomlabs-ai/headroom/pulls?q=author%3Ahandlecusion+is%3Amerged) |  |
-| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | AI coding agent for the terminal | ⭐ 38,853 | [2](https://github.com/can1357/oh-my-pi/pulls?q=author%3Ahandlecusion+is%3Amerged) |  |
-| [fathah/hermes-desktop](https://github.com/fathah/hermes-desktop) | desktop companion for Hermes Agent | ⭐ 14,570 | [2](https://github.com/fathah/hermes-desktop/pulls?q=author%3Ahandlecusion+is%3Amerged) |  |
-| [achiya-automation/safari-mcp](https://github.com/achiya-automation/safari-mcp) | native Safari browser automation for AI agents via AppleScript | ⭐ 242 | [1](https://github.com/achiya-automation/safari-mcp/pulls?q=author%3Ahandlecusion+is%3Amerged) |  |
+| [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | compress tool outputs, logs, files, and RAG chunks before they reach the LLM | ⭐ 79,683 | [2](https://github.com/headroomlabs-ai/headroom/pulls?q=author%3Ahandlecusion+is%3Amerged) |  |
+| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | AI coding agent for the terminal | ⭐ 39,050 | [2](https://github.com/can1357/oh-my-pi/pulls?q=author%3Ahandlecusion+is%3Amerged) |  |
+| [fathah/hermes-desktop](https://github.com/fathah/hermes-desktop) | desktop companion for Hermes Agent | ⭐ 14,577 | [2](https://github.com/fathah/hermes-desktop/pulls?q=author%3Ahandlecusion+is%3Amerged) |  |
+| [achiya-automation/safari-mcp](https://github.com/achiya-automation/safari-mcp) | native Safari browser automation for AI agents via AppleScript | ⭐ 244 | [1](https://github.com/achiya-automation/safari-mcp/pulls?q=author%3Ahandlecusion+is%3Amerged) |  |
 
 ### Editor tooling
 
@@ -64,7 +64,7 @@ Building local-first substrates where agents can see, act, and leave evidence �
 
 | Project | Description | Stars | Merged PRs | Notes |
 |:--|:--|--:|:-:|:--|
-| [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed) | local-first clinical NER & HIPAA PII de-identification, 100% on-device | ⭐ 5,803 | [1](https://github.com/maziyarpanahi/openmed/pulls?q=author%3Ahandlecusion+is%3Amerged) |  |
+| [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed) | local-first clinical NER & HIPAA PII de-identification, 100% on-device | ⭐ 5,806 | [1](https://github.com/maziyarpanahi/openmed/pulls?q=author%3Ahandlecusion+is%3Amerged) |  |
 
 <!-- OSS_END -->
 
